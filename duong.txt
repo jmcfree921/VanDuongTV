@@ -44,7 +44,7 @@ https://vmttv.dpdns.org/tv360/?id=vtv10
 https://freem3u.xyz/api/live/play.m3u8?vid=25
 #EXTINF:-1 tvg-id="vinhlong2hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/mVV5NY35/thvl2.png", THVL2 - TH Vĩnh Long 2
 https://freem3u.xyz/api/live/play.m3u8?vid=26
-#EXTINF:-1 tvg-id="vinhlong3hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/5pSw8BS/thvl3.png, THVL3 - TH Vĩnh Long 3
+#EXTINF:-1 tvg-id="vinhlong3hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/5pSw8BS/thvl3.png", THVL3 - TH Vĩnh Long 3
 https://freem3u.xyz/api/live/play.m3u8?vid=219
 #EXTINF:-1 tvg-id="vinhlong4hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/9F0vPzs/thvl4.png", THVL4 - TH Vĩnh Long 4
 https://freem3u.xyz/api/live/play.m3u8?vid=220
