@@ -40,15 +40,15 @@ https://vmttv.dpdns.org/tv360/?id=vtv10
 
 # Disclaimer: Links were collected on the internet. For legal issues, please contact appropriate media file owners/hosters.
 
-#EXTINF:-1 tvg-id="vinhlong1hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/r6IbnRN.png", THVL1 - TH Vĩnh Long 1
+#EXTINF:-1 tvg-id="vinhlong1hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/84j6HVVH/thvl1.png", THVL1 - TH Vĩnh Long 1
 https://freem3u.xyz/api/live/play.m3u8?vid=25
-#EXTINF:-1 tvg-id="vinhlong2hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/g326arg.png", THVL2 - TH Vĩnh Long 2
+#EXTINF:-1 tvg-id="vinhlong2hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/mVV5NY35/thvl2.png", THVL2 - TH Vĩnh Long 2
 https://freem3u.xyz/api/live/play.m3u8?vid=26
-#EXTINF:-1 tvg-id="vinhlong3hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/qMjSouE.png", THVL3 - TH Vĩnh Long 3
+#EXTINF:-1 tvg-id="vinhlong3hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/5pSw8BS/thvl3.png, THVL3 - TH Vĩnh Long 3
 https://freem3u.xyz/api/live/play.m3u8?vid=219
-#EXTINF:-1 tvg-id="vinhlong4hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/9XL9vSE.png", THVL4 - TH Vĩnh Long 4
+#EXTINF:-1 tvg-id="vinhlong4hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/9F0vPzs/thvl4.png", THVL4 - TH Vĩnh Long 4
 https://freem3u.xyz/api/live/play.m3u8?vid=220
-#EXTINF:-1 tvg-id="vinhlong5hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/Kmn6jJw.png", THVL5 - TH Vĩnh Long 5
+#EXTINF:-1 tvg-id="vinhlong5hd" group-title="Kênh Vĩnh Long" tvg-logo="https://i.ibb.co/WWDKtS8N/thvl5.png", THVL5 - TH Vĩnh Long 5
 https://freem3u.xyz/api/live/play.m3u8?vid=91
 
 #EXTINF:-1 tvg-id="quangngai" group-title="Kênh địa phương" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260421/2026042113/phPCrNicoD-QN1-THUMBNAIL-KENHVTVgo-500x281.webp", QNgTV1 - TH Quảng Ngãi
