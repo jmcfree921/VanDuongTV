@@ -18,23 +18,23 @@
     "extractor": "stripchat"
   },
     "source4": {
-    "name": "AI",
-    "url": "https://youzidj.com/"
+    "name": "vlxx",
+    "url": "https://vlxx.net/"
   },
   "source5": {
-    "name": "NEW VIDEO",
-    "url": "https://sextop1.house"
+    "name": "misav",
+    "url": "https://missav.ws/dm230/vi"
   },
   "source6": {
-    "name": "VIDEO HD",
-    "url": "https://javhdz.page"
+    "name": "123av",
+    "url": "https://123av.com/vi"
   },
     "source7": {
     "name": "JPN HD",
-    "url": "https://nangcuc01.com"
+    "url": "https://javhdz.shop/"
   },
   "source8": {
     "name": "Ai2",
-    "url": "https://huangguoai.com/"
+    "url": "https://youzidj.com//"
   }
 }
