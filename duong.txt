@@ -1,41 +1,37 @@
 #EXTM3U url-tvg="https://lichphatsong.io.vn/epg.xml"
-#EXTINF:-1 tvg-id="vtv1hd" group-title="📺 VTV" group-logo="https://i.imgur.com/NB53sZL.png" tvg-logo="https://i.ibb.co/Mx2f0pz4/1.png",VTV1 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv1/live247-hls-avc/vtv1-avc1_5600000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv1
-#EXTINF:-1 tvg-id="vtv2hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/PGNgKx9V/2.png",VTV2 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv2/live247-hls-avc/vtv2-avc1_5600000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv2
-#EXTINF:-1 tvg-id="vtv3hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/Y7NfwgYG/3.png",VTV3 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv3/live247-hls-avc/vtv3-avc1_5600000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv3
-#EXTINF:-1 tvg-id="vtv4hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/LzwVFsZX/4.png",VTV4 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv4/live247-hls-avc/vtv4-avc1_5600000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv4
-#EXTINF:-1 tvg-id="vtv5hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/DHYhZ3hp/5.png",VTV5 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv5/live247-hls-avc/vtv5-avc1_5600000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv5
-#EXTINF:-1 tvg-id="vtv5hdtnb" group-title="📺 VTV" tvg-logo="https://i.ibb.co/jKfTpYv/5tnb.png",VTV5 TÂY NAM BỘ HD
-#https://vips-livecdn.fptplay.net/live/media/vtv5tnb/live-hls-avc/vtv5tnb-avc1_4000000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo
-#EXTINF:-1 tvg-id="vtv5hdtn" group-title="📺 VTV" tvg-logo="https://i.ibb.co/W4JJFvp0/5tn.png",VTV5 TÂY NGUYÊN HD
-#https://vips-livecdn.fptplay.net/live/media/vtv5tn/live-hls-avc/vtv5tn-avc1_4000000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen
-#EXTINF:-1 tvg-id="vtv6hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/Jw7jLfBH/6.png",VTV6 HD
-https://vmttv.dpdns.org/tv360/?id=vtv6
-#EXTINF:-1 tvg-id="vtv7hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/ZRbyjhXg/7.png",VTV7 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv7/live247-hls-avc/vtv7-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv7
-#EXTINF:-1 tvg-id="vtv8hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/CKBzy9T1/8.png",VTV8 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv8/live-hls-avc/vtv8-avc1_4000000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv8
-#EXTINF:-1 tvg-id="vtv9hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/fwXvSSn/9.png",VTV9 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv9/live247-hls-avc/vtv9-avc1_5600000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv9
-#EXTINF:-1 tvg-id="vtv10hd" group-title="📺 VTV" tvg-logo="https://i.ibb.co/WN9m3qvT/10.png",VTV10 HD
-#https://vips-livecdn.fptplay.net/live/media/vtv10/live247-hls-avc/vtv10-avc1_5600000=10000-mp4a_131600=20000.m3u8
-https://vmttv.dpdns.org/tv360/?id=vtv10
-###EXTINF:-1 tvg-logo="https://i.ibb.co/JFFR2RWJ/vntoday.png" group-title="📺 VTV",Vietnam Today
-#https://vips-livecdn.fptplay.net/live/media/vietnamtoday/live-hls-avc/vietnamtoday-avc1_4000000=10000-mp4a_131600=20000.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="vtv1" tvg-name="VTV1 HD" tvg-logo="https://i.ibb.co/Mx2f0pz4/1.png" group-title="VTV Group",VTV1 HD
+https://dethich.pw/vtv1/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv2" tvg-name="VTV2 HD" tvg-logo="https://i.ibb.co/PGNgKx9V/2.png" group-title="VTV Group",VTV2 HD
+https://dethich.pw/vtv2/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv3" tvg-name="VTV3 HD" tvg-logo="https://i.ibb.co/Y7NfwgYG/3.png" group-title="VTV Group",VTV3 HD
+https://dethich.pw/vtv3/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv4" tvg-name="VTV4 HD" tvg-logo="https://i.ibb.co/LzwVFsZX/4.png" group-title="VTV Group",VTV4 HD
+https://dethich.pw/vtv4/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv5" tvg-name="VTV5 HD" tvg-logo="https://i.ibb.co/DHYhZ3hp/5.png" group-title="VTV Group",VTV5 HD
+https://dethich.pw/vtv5/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv6" tvg-name="VTV6 HD" tvg-logo="https://i.ibb.co/Jw7jLfBH/6.png" group-title="VTV Group",VTV6 HD
+https://dethich.pw/vtv6/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv7" tvg-name="VTV7 HD" tvg-logo="https://i.ibb.co/ZRbyjhXg/7.png" group-title="VTV Group",VTV7 HD
+https://dethich.pw/vtv7/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv8" tvg-name="VTV8 HD" tvg-logo="https://i.ibb.co/CKBzy9T1/8.png" group-title="VTV Group",VTV8 HD
+https://dethich.pw/vtv8/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv9" tvg-name="VTV9 HD" tvg-logo="https://i.ibb.co/fwXvSSn/9.png" group-title="VTV Group",VTV9 HD
+https://dethich.pw/vtv9/index.m3u8
+
+#EXTINF:-1 tvg-id="vtv10" tvg-name="VTV10 HD" tvg-logo="https://i.ibb.co/WN9m3qvT/10.png" group-title="VTV Group",VTV10 HD
+https://dethich.pw/vtv10/index.m3u8
+
 
 
 # Disclaimer: Links were collected on the internet. For legal issues, please contact appropriate media file owners/hosters.
