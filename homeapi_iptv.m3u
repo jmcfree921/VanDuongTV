@@ -1,0 +1,253 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="VTV1" tvg-id="vtvcab:VTV1_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv1.png" group-title="Kênh VTV",VTV1
+https://live.fptplay53.net/live/media/vtv1/live247-hls-avc/vtv1-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:-1 tvg-name="VTV2" tvg-id="vtvcab:VTV2_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv2.png" group-title="Kênh VTV",VTV2
+https://vips-livecdn.fptplay.net/live/media/vtv2/live247-hls-avc/vtv2-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:-1 tvg-name="VTV3" tvg-id="vtvcab:VTV3_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv3.png" group-title="Kênh VTV",VTV3
+https://vips-livecdn.fptplay.net/live/media/vtv3/live247-hls-avc/vtv3-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-name="VTV4" tvg-id="vtvcab:VTV4_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv4.png" group-title="Kênh VTV",VTV4
+https://live.fptplay53.net/live/media/vtv4/live247-hls-avc/vtv4-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:-1 tvg-name="VTV5" tvg-id="vtvcab:VTV5_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv5.png" group-title="Kênh VTV",VTV5
+https://live.fptplay53.net/live/media/vtv5/live247-hls-avc/vtv5-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:-1 tvg-name="VTV6" tvg-id="mytv:6" tvg-logo="https://nexttivi.github.io/logo/vtv6.png" group-title="Kênh VTV",VTV6
+https://vips-livecdn.fptplay.net/live/media/vtv6/live247-hls-avc/vtv6-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-name="VTV7" tvg-id="vtvcab:VTV7_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv7.png" group-title="Kênh VTV",VTV7
+https://vips-livecdn.fptplay.net/live/media/vtv7/live247-hls-avc/vtv7-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-name="VTV8" tvg-id="vtvcab:VTV8_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv8.png" group-title="Kênh VTV",VTV8
+https://vips-livecdn.fptplay.net/live/media/vtv8/live-hls-avc/vtv8-avc1_4000000=10000-mp4a_131600=20000.m3u8
+#EXTINF:-1 tvg-name="VTV9" tvg-id="vtvcab:VTV9_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv9.png" group-title="Kênh VTV",VTV9
+https://vips-livecdn.fptplay.net/live/media/vtv9/live247-hls-avc/vtv9-avc1_5600000=10000-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 tvg-name="VTV10" tvg-id="vtvcab:VTV6_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtv10.png" group-title="Kênh VTV",VTV10
+https://vips-livecdn.fptplay.net/live/media/vtv10/live247-hls-avc/vtv10-avc1_5600000=10000-mp4a_131600=20000.m3u8
+#EXTINF:-1 tvg-name="VTV5 Tây nguyên" tvg-id="mytv:642" tvg-logo="https://nexttivi.github.io/logo/vtv5tn.png" group-title="Kênh VTV",VTV5 Tây nguyên
+https://live.fptplay53.net/live/media/vtv5tn/live-hls-avc/vtv5tn-avc1_4000000=10000-mp4a_131600=20000.m3u8
+#EXTINF:-1 tvg-name="VTV5 Tây nam bộ" tvg-id="mytv:615" tvg-logo="https://nexttivi.github.io/logo/vtv5tnb.png" group-title="Kênh VTV",VTV5 Tây nam bộ
+https://live.fptplay53.net/live/media/vtv5tnb/live-hls-avc/vtv5tnb-avc1_4000000=10000-mp4a_131600=20000.m3u8
+#EXTINF:-1 tvg-name="VietnamToday" tvg-id="mytv:857" tvg-logo="https://nexttivi.github.io/logo/vietnamtoday.png" group-title="Kênh VTV",VietnamToday
+https://live.fptplay53.net/fnxhd1/vntoday_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:-1 tvg-name="An Ninh TV" tvg-id="vtvcab:ANTV_M" tvg-logo="https://nexttivi.github.io/logo/antv.png" group-title="Kênh Thiết yếu",An Ninh TV
+https://live.fptplay53.net/fnxhd2/anninhtv_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Quốc Phòng" tvg-id="vtvcab:QPVN_M" tvg-logo="https://nexttivi.github.io/logo/qpvn.png" group-title="Kênh Thiết yếu",Quốc Phòng
+https://qpvn.vn/live/qpvn/master.m3u8
+#EXTINF:-1 tvg-name="Vĩnh Long 1" tvg-id="tv360:25" tvg-logo="https://nexttivi.github.io/logo/thvl1.png" group-title="Kênh Vĩnh Long",Vĩnh Long 1
+https://live.fptplay53.net/epzhd2/vinhlong1_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Vĩnh Long 2" tvg-id="tv360:26" tvg-logo="https://nexttivi.github.io/logo/thvl2.png" group-title="Kênh Vĩnh Long",Vĩnh Long 2
+https://live.fptplay53.net/epzhd2/vinhlong2_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Vĩnh Long 3" tvg-id="tv360:219" tvg-logo="https://nexttivi.github.io/logo/thvl3.png" group-title="Kênh Vĩnh Long",Vĩnh Long 3
+https://live.fptplay53.net/epzhd2/vinhlong3_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Vĩnh Long 4" tvg-id="tv360:220" tvg-logo="https://nexttivi.github.io/logo/thvl4.png" group-title="Kênh Vĩnh Long",Vĩnh Long 4
+https://freem3u.xyz/api/live/play.m3u8?vid=220
+#EXTINF:-1 tvg-name="Vĩnh Long 5" tvg-id="tv360:91" tvg-logo="https://nexttivi.github.io/logo/thvl5.png" group-title="Kênh Vĩnh Long",Vĩnh Long 5
+https://freem3u.xyz/api/live/play.m3u8?vid=91
+#EXTINF:-1 tvg-name="Bloomberg Channel" tvg-id="msky:148" tvg-logo="https://nexttivi.github.io/logo/blomberg.png" group-title="Kênh Quốc tế",Bloomberg Channel
+https://bloomberg.com/media-manifest/streams/asia.m3u8
+#EXTINF:-1 tvg-name="ABC Australia" tvg-id="msky:161" tvg-logo="https://nexttivi.github.io/logo/abcautralia.png" group-title="Kênh Quốc tế",ABC Australia
+http://iptv12k.com:35461/live/m241228343932464/111111/228.ts
+#EXTINF:-1 tvg-name="Asia Foot Network" tvg-id="mytv:298" tvg-logo="https://nexttivi.github.io/logo/afn.png" group-title="Kênh Quốc tế",Asia Foot Network
+https://live.fptplay53.net/fnxhd2/afchd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="CNBC" tvg-id="mytv:358" tvg-logo="https://nexttivi.github.io/logo/cnbc.png" group-title="Kênh Quốc tế",CNBC
+https://live.fptplay53.net/fnxhd1/cnbchd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Davinci" tvg-id="mytv:294" tvg-logo="https://nexttivi.github.io/logo/davinci.png" group-title="Kênh Quốc tế",Davinci
+https://live.fptplay53.net/fnxhd2/davincihd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Home and Garden Televison" tvg-id="tv360:99" tvg-logo="https://nexttivi.github.io/logo/hgtv.png" group-title="Kênh Quốc tế",Home and Garden Televison
+http://iptv12k.com:35461/live/m241228343932464/111111/1744.ts
+#EXTINF:-1 tvg-name="KIX" tvg-id="tv360:9901" tvg-logo="https://nexttivi.github.io/logo/kix.png" group-title="Kênh Quốc tế",KIX
+https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Arirang Korea" tvg-id="mytv:63" tvg-logo="https://nexttivi.github.io/logo/arirang.png" group-title="Kênh Quốc tế",Arirang Korea
+https://live.fptplay53.net/fnxhd1/airanghd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="NHK World" tvg-id="mytv:185" tvg-logo="https://nexttivi.github.io/logo/nhkworld.png" group-title="Kênh Quốc tế",NHK World
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-name="Channel News Asia" tvg-id="tv360:112" tvg-logo="https://nexttivi.github.io/logo/cna.png" group-title="Kênh Quốc tế",Channel News Asia
+https://amg01082-amg01082c1-cna-worldwide-2842.playouts.now.amagi.tv/cna-cnanews-samsung/playlist.m3u8
+#EXTINF:-1 tvg-name="DW" tvg-id="mytv:313" tvg-logo="https://nexttivi.github.io/logo/dw.png" group-title="Kênh Quốc tế",DW
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 tvg-name="France 24" tvg-id="tv360:96" tvg-logo="https://nexttivi.github.io/logo/france24.png" group-title="Kênh Quốc tế",France 24
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-name="KBS World" tvg-id="tv360:213" tvg-logo="https://nexttivi.github.io/logo/kbsworld.png" group-title="Kênh Quốc tế",KBS World
+https://live.fptplay53.net/epzhd2/kbs_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="History Channel" tvg-id="tv360:9856" tvg-logo="https://nexttivi.github.io/logo/history.png" group-title="Kênh Quốc tế",History Channel
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
+#EXTINF:-1 tvg-name="TV5 Monde" tvg-id="tv360:9852" tvg-logo="https://nexttivi.github.io/logo/tv5.png" group-title="Kênh Quốc tế",TV5 Monde
+https://freem3u.xyz/api/live/play.m3u8?vid=9852
+#EXTINF:-1 tvg-name="TV5 Monde Info" tvg-id="epg.pw:" tvg-logo="https://nexttivi.github.io/logo/tv5info.png" group-title="Kênh Quốc tế",TV5 Monde Info
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
+#EXTINF:-1 tvg-name="TV5 Monde Style" tvg-id="epg.pw:" tvg-logo="https://nexttivi.github.io/logo/tv5style.png" group-title="Kênh Quốc tế",TV5 Monde Style
+https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
+#EXTINF:-1 tvg-name="TV5 Monde + Chefs" tvg-id="epg.pw:" tvg-logo="https://nexttivi.github.io/logo/tv5chefs.png" group-title="Kênh Quốc tế",TV5 Monde + Chefs
+https://api-ott.tv5monde.com/loggingmediaurlpassthrough/a.m3u8?version=12&id=174&partner=tv5mondeplus
+#EXTINF:-1 tvg-name="TV5 Monde + Voyage" tvg-id="epg.pw:" tvg-logo="https://nexttivi.github.io/logo/tv5voyage.png" group-title="Kênh Quốc tế",TV5 Monde + Voyage
+https://api-ott.tv5monde.com/loggingmediaurlpassthrough/a.m3u8?version=12&id=172&partner=tv5mondeplus
+#EXTINF:-1 tvg-name="Love Nature" tvg-id="epg.pw:" tvg-logo="https://nexttivi.github.io/logo/lovenature.png" group-title="Kênh Quốc tế",Love Nature
+https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+#EXTINF:-1 tvg-name="On Echannel" tvg-id="vtvcab:E_CHANNEL_M" tvg-logo="https://nexttivi.github.io/logo/vtvcab5.png" group-title="Kênh VTVcab ON",On Echannel
+https://freem3u.xyz/api/live/play.m3u8?vid=182
+#EXTINF:-1 tvg-name="On O2TV" tvg-id="mytv:27" tvg-logo="https://nexttivi.github.io/logo/vtvcab7.png" group-title="Kênh VTVcab ON",On O2TV
+https://freem3u.xyz/api/live/play.m3u8?vid=136
+#EXTINF:-1 tvg-name="On info TV" tvg-id="vtvcab:INFO_TV_M" tvg-logo="https://nexttivi.github.io/logo/vtvcab9.png" group-title="Kênh VTVcab ON",On info TV
+https://freem3u.xyz/api/live/play.m3u8?vid=189
+#EXTINF:-1 tvg-name="On Cine" tvg-id="vtvcab:FILM_TV_M" tvg-logo="https://nexttivi.github.io/logo/vtvcab10.png" group-title="Kênh VTVcab ON",On Cine
+https://freem3u.xyz/api/live/play.m3u8?vid=176
+#EXTINF:-1 tvg-name="On Style" tvg-id="vtvcab:STYLE_TV_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtvcab12.png" group-title="Kênh VTVcab ON",On Style
+https://freem3u.xyz/api/live/play.m3u8?vid=184
+#EXTINF:-1 tvg-name="On Music" tvg-id="mytv:439" tvg-logo="https://nexttivi.github.io/logo/vtvcab15.png" group-title="Kênh VTVcab ON",On Music
+https://freem3u.xyz/api/live/play.m3u8?vid=185
+#EXTINF:-1 tvg-name="On TrendingTV" tvg-id="vtvcab:YEAH1_TV_M" tvg-logo="https://nexttivi.github.io/logo/vtvcab17.png" group-title="Kênh VTVcab ON",On TrendingTV
+https://freem3u.xyz/api/live/play.m3u8?vid=186
+#EXTINF:-1 tvg-name="On Vfamily" tvg-id="vtvcab:VFAMILY_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtvcab20.png" group-title="Kênh VTVcab ON",On Vfamily
+https://freem3u.xyz/api/live/play.m3u8?vid=187
+#EXTINF:-1 tvg-name="On Life" tvg-id="vtvcab:LIFE_TV_M" tvg-logo="https://nexttivi.github.io/logo/vtvcab22.png" group-title="Kênh VTVcab ON",On Life
+https://freem3u.xyz/api/live/play.m3u8?vid=188
+#EXTINF:-1 tvg-name="ON Golf" tvg-id="vtvcab:THETHAO_GOLF_HD_M" tvg-logo="https://nexttivi.github.io/logo/vtvcab23.png" group-title="Kênh VTVcab ON",ON Golf
+https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
+#EXTINF:-1 tvg-name="HTV1" tvg-id="mytv:7" tvg-logo="https://nexttivi.github.io/logo/htv1.png" group-title="Kênh HTV",HTV1
+https://live.fptplay53.net/epzhd1/htv1_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="HTV2 Vie Channel" tvg-id="mytv:127" tvg-logo="https://nexttivi.github.io/logo/htv2.png" group-title="Kênh HTV",HTV2 Vie Channel
+https://live.fptplay53.net/epzhd1/htv2hd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="HTV3" tvg-id="tv360:192" tvg-logo="https://nexttivi.github.io/logo/htv3.png" group-title="Kênh HTV",HTV3
+https://live.fptplay53.net/epzhd1/htv3_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="HTV4" tvg-id="mytv:9" tvg-logo="https://nexttivi.github.io/logo/htv4.png" group-title="Kênh HTV",HTV4
+https://live.fptplay53.net/epzhd1/htv4_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="HTV7" tvg-id="mytv:128" tvg-logo="https://nexttivi.github.io/logo/htv7.png" group-title="Kênh HTV",HTV7
+https://live.fptplay53.net/epzhd1/htv7hd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="HTV9" tvg-id="mytv:190" tvg-logo="https://nexttivi.github.io/logo/htv9.png" group-title="Kênh HTV",HTV9
+https://live.fptplay53.net/epzhd1/htv9hd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="HTV Thể Thao" tvg-id="mytv:18" tvg-logo="https://nexttivi.github.io/logo/htvthethao.png" group-title="Kênh HTV",HTV Thể Thao
+https://live.fptplay53.net/live/media/htvthethao/live247-hls-avc/index.m3u8
+#EXTINF:-1 tvg-name="Thuần Việt" tvg-id="mytv:300" tvg-logo="https://nexttivi.github.io/logo/thuanviet.png" group-title="Kênh HTV",Thuần Việt
+https://live.fptplay53.net/epzhd1/htvcthuanviethd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Gia Đình" tvg-id="mytv:14" tvg-logo="https://nexttivi.github.io/logo/giadinh.png" group-title="Kênh HTV",Gia Đình
+https://live.fptplay53.net/epzhd1/htvcgiadinh_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Phụ Nữ" tvg-id="mytv:16" tvg-logo="https://nexttivi.github.io/logo/phunu.png" group-title="Kênh HTV",Phụ Nữ
+https://live.fptplay53.net/epzhd1/htvcphunu_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Ca Nhạc" tvg-id="mytv:12" tvg-logo="https://nexttivi.github.io/logo/canhac.png" group-title="Kênh HTV",Ca Nhạc
+https://freem3u.xyz/api/live/play.m3u8?vid=14
+#EXTINF:-1 tvg-name="Phim" tvg-id="mytv:302" tvg-logo="https://nexttivi.github.io/logo/phim.png" group-title="Kênh HTV",Phim
+https://freem3u.xyz/api/live/play.m3u8?vid=15
+#EXTINF:-1 tvg-name="Du Lịch Và Cuộc Sống" tvg-id="mytv:13" tvg-logo="https://nexttivi.github.io/logo/dulich.png" group-title="Kênh HTV",Du Lịch Và Cuộc Sống
+https://live.fptplay53.net/epzhd1/htvcdulich_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="HTVC+" tvg-id="mytv:384" tvg-logo="https://nexttivi.github.io/logo/htvcplus.png" group-title="Kênh HTV",HTVC+
+https://live.fptplay53.net/epzhd1/htvcplus_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="SCTV2 Today TV" tvg-id="mytv:772" tvg-logo="https://nexttivi.github.io/logo/sctv2.png" group-title="Kênh SCTV",SCTV2 Today TV
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
+#EXTINF:-1 tvg-name="SCTV3 See" tvg-id="mytv:775" tvg-logo="https://nexttivi.github.io/logo/sctv3.png" group-title="Kênh SCTV",SCTV3 See
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv3/master.m3u8
+#EXTINF:-1 tvg-name="SCTV4" tvg-id="mytv:778" tvg-logo="https://nexttivi.github.io/logo/sctv4.png" group-title="Kênh SCTV",SCTV4
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
+#EXTINF:-1 tvg-name="SCTV6" tvg-id="mytv:781" tvg-logo="https://nexttivi.github.io/logo/sctv6.png" group-title="Kênh SCTV",SCTV6
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8
+#EXTINF:-1 tvg-name="SCTV7" tvg-id="mytv:784" tvg-logo="https://nexttivi.github.io/logo/sctv7.png" group-title="Kênh SCTV",SCTV7
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
+#EXTINF:-1 tvg-name="SCTV9" tvg-id="mytv:790" tvg-logo="https://nexttivi.github.io/logo/sctv9.png" group-title="Kênh SCTV",SCTV9
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8
+#EXTINF:-1 tvg-name="SCTV11" tvg-id="mytv:793" tvg-logo="https://nexttivi.github.io/logo/sctv11.png" group-title="Kênh SCTV",SCTV11
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
+#EXTINF:-1 tvg-name="SCTV12" tvg-id="mytv:796" tvg-logo="https://nexttivi.github.io/logo/sctv12.png" group-title="Kênh SCTV",SCTV12
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8
+#EXTINF:-1 tvg-name="SCTV13" tvg-id="mytv:799" tvg-logo="https://nexttivi.github.io/logo/sctv13.png" group-title="Kênh SCTV",SCTV13
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8
+#EXTINF:-1 tvg-name="SCTV14 Kênh Phim Việt" tvg-id="mytv:802" tvg-logo="https://nexttivi.github.io/logo/sctv14.png" group-title="Kênh SCTV",SCTV14 Kênh Phim Việt
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
+#EXTINF:-1 tvg-name="SCTV16 Phim Nước Ngoài Đặc Sắc" tvg-id="mytv:805" tvg-logo="https://nexttivi.github.io/logo/sctv16.png" group-title="Kênh SCTV",SCTV16 Phim Nước Ngoài Đặc Sắc
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8
+#EXTINF:-1 tvg-name="SCTV18" tvg-id="mytv:808" tvg-logo="https://nexttivi.github.io/logo/sctv18.png" group-title="Kênh SCTV",SCTV18
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8
+#EXTINF:-1 tvg-name="SCTV19" tvg-id="mytv:" tvg-logo="https://nexttivi.github.io/logo/sctv19.png" group-title="Kênh SCTV",SCTV19
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8
+#EXTINF:-1 tvg-name="SCTV20" tvg-id="mytv:811" tvg-logo="https://nexttivi.github.io/logo/sctv20.png" group-title="Kênh SCTV",SCTV20
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8
+#EXTINF:-1 tvg-name="HITV" tvg-id="tv360:32" tvg-logo="https://nexttivi.github.io/logo/hitv.png" group-title="Kênh Địa phương",HITV
+https://vmttv.dpdns.org/tv360/?id=hitv
+#EXTINF:-1 tvg-name="YOU TV" tvg-id="tv360:31" tvg-logo="https://nexttivi.github.io/logo/youtv.png" group-title="Kênh Địa phương",YOU TV
+https://freem3u.xyz/api/live/play.m3u8?vid=31
+#EXTINF:-1 tvg-name="Hà Nội 1" tvg-id="mytv:400" tvg-logo="https://nexttivi.github.io/logo/hanoi1.png" group-title="Kênh Địa phương",Hà Nội 1
+https://live.fptplay53.net/fnxhd2/hanoitv1_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Hà Nội 2" tvg-id="mytv:401" tvg-logo="https://nexttivi.github.io/logo/hanoi2.png" group-title="Kênh Địa phương",Hà Nội 2
+https://live.fptplay53.net/fnxhd1/hntv2_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Cao Bằng" tvg-id="tv360:48" tvg-logo="https://nexttivi.github.io/logo/caobang.png" group-title="Kênh Địa phương",Cao Bằng
+https://stream.thingnet.vn/live/smil:CRTV.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Tuyên Quang" tvg-id="mytv:154" tvg-logo="https://nexttivi.github.io/logo/tuyenquang.png" group-title="Kênh Địa phương",Tuyên Quang
+https://streaming.tuyenquangtv.vn/channel/tuyenquang/playlist.m3u8
+#EXTINF:-1 tvg-name="Điện Biên" tvg-id="vtvcab:DIENBIEN_M" tvg-logo="https://nexttivi.github.io/logo/dienbien.png" group-title="Kênh Địa phương",Điện Biên
+https://live.fptplay53.net/fnxsd1/dienbien_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Lai Châu" tvg-id="vtvcab:LAICHAU_M" tvg-logo="https://nexttivi.github.io/logo/laichau.png" group-title="Kênh Địa phương",Lai Châu
+https://live.fptplay53.net/fnxsd1/laichau_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Sơn La" tvg-id="mytv:157" tvg-logo="https://nexttivi.github.io/logo/sonla.png" group-title="Kênh Địa phương",Sơn La
+https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
+#EXTINF:-1 tvg-name="Lào Cai" tvg-id="mytv:116" tvg-logo="https://nexttivi.github.io/logo/laocai.png" group-title="Kênh Địa phương",Lào Cai
+https://live.fptplay53.net/fnxsd1/laocai_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Thái Nguyên" tvg-id="mytv:406" tvg-logo="https://nexttivi.github.io/logo/thainguyen.png" group-title="Kênh Địa phương",Thái Nguyên
+https://live.fptplay53.net/fnxsd1/thainguyen_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Lạng Sơn" tvg-id="mytv:193" tvg-logo="https://nexttivi.github.io/logo/langson.png" group-title="Kênh Địa phương",Lạng Sơn
+https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
+#EXTINF:-1 tvg-name="Quảng Ninh 1" tvg-id="mytv:455" tvg-logo="https://nexttivi.github.io/logo/quangninh1.png" group-title="Kênh Địa phương",Quảng Ninh 1
+https://liveh12.vtvprime.vn/hls/QUANGNINHTV/index.m3u8
+#EXTINF:-1 tvg-name="Quảng Ninh 3" tvg-id="vtvcab:QUANGNINH3_M" tvg-logo="https://nexttivi.github.io/logo/quangninh3.png" group-title="Kênh Địa phương",Quảng Ninh 3
+https://liveh34.vtvprime.vn/hls/QUANGNINH3/index.m3u8
+#EXTINF:-1 tvg-name="Bắc Ninh" tvg-id="mytv:183" tvg-logo="https://nexttivi.github.io/logo/bacninh.png" group-title="Kênh Địa phương",Bắc Ninh
+https://vmttv.dpdns.org/tv360/?id=bac-ninh
+#EXTINF:-1 tvg-name="Phú Thọ" tvg-id="mytv:410" tvg-logo="https://nexttivi.github.io/logo/phutho.png" group-title="Kênh Địa phương",Phú Thọ
+https://live.fptplay53.net/fnxsd1/phutho_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Hải Phòng" tvg-id="mytv:407" tvg-logo="https://nexttivi.github.io/logo/haiphong.png" group-title="Kênh Địa phương",Hải Phòng
+https://live.mediatech.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/chunklist.m3u8
+#EXTINF:-1 tvg-name="Hải Phòng 3" tvg-id="mytv:616" tvg-logo="https://nexttivi.github.io/logo/haiphong3.png" group-title="Kênh Địa phương",Hải Phòng 3
+https://freem3u.xyz/api/live/play.m3u8?vid=59
+#EXTINF:-1 tvg-name="Hưng Yên" tvg-id="mytv:408" tvg-logo="https://nexttivi.github.io/logo/hungyen.png" group-title="Kênh Địa phương",Hưng Yên
+https://live.mediatech.vn/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8
+#EXTINF:-1 tvg-name="Ninh Bình" tvg-id="mytv:160" tvg-logo="https://nexttivi.github.io/logo/ninhbinh.png" group-title="Kênh Địa phương",Ninh Bình
+https://live.fptplay53.net/fnxsd1/ninhbinh_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Thanh Hóa" tvg-id="tv360:65" tvg-logo="https://nexttivi.github.io/logo/thanhhoa.png" group-title="Kênh Địa phương",Thanh Hóa
+https://liveh12.vtvprime.vn/hls/THANHHOATV/index.m3u8
+#EXTINF:-1 tvg-name="Nghệ An" tvg-id="mytv:453" tvg-logo="https://nexttivi.github.io/logo/nghean.png" group-title="Kênh Địa phương",Nghệ An
+https://freem3u.xyz/api/live/play.m3u8?vid=74
+#EXTINF:-1 tvg-name="Hà Tĩnh" tvg-id="mytv:405" tvg-logo="https://nexttivi.github.io/logo/hatinh.png" group-title="Kênh Địa phương",Hà Tĩnh
+https://live.fptplay53.net/fnxsd1/hatinh_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Quảng Trị" tvg-id="tv360:83" tvg-logo="https://nexttivi.github.io/logo/quangtri.png" group-title="Kênh Địa phương",Quảng Trị
+https://freem3u.xyz/api/live/play.m3u8?vid=83
+#EXTINF:-1 tvg-name="Huế" tvg-id="mytv:168" tvg-logo="https://nexttivi.github.io/logo/hue.png" group-title="Kênh Địa phương",Huế
+https://vtvgolive-ott4.vtvdigital.vn/live/huetv/playlist.m3u8
+#EXTINF:-1 tvg-name="Đà Nẵng 1" tvg-id="mytv:90" tvg-logo="https://nexttivi.github.io/logo/danang1.png" group-title="Kênh Địa phương",Đà Nẵng 1
+https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8
+#EXTINF:-1 tvg-name="Đà Nẵng 2" tvg-id="mytv:60" tvg-logo="https://nexttivi.github.io/logo/danang2.png" group-title="Kênh Địa phương",Đà Nẵng 2
+https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
+#EXTINF:-1 tvg-name="Quảng Ngãi 1" tvg-id="mytv:172" tvg-logo="https://nexttivi.github.io/logo/quangngai1.png" group-title="Kênh Địa phương",Quảng Ngãi 1
+https://vtvgolive-ott3.vtvdigital.vn/live/quangngaitv/playlist.m3u8
+#EXTINF:-1 tvg-name="Quảng Ngãi 2" tvg-id="mytv:173" tvg-logo="https://nexttivi.github.io/logo/quangngai2.png" group-title="Kênh Địa phương",Quảng Ngãi 2
+https://vtvgolive-ott3.vtvdigital.vn/live/bentretv/chunklist_2.m3u8
+#EXTINF:-1 tvg-name="Gia Lai" tvg-id="mytv:172" tvg-logo="https://nexttivi.github.io/logo/gialai.png" group-title="Kênh Địa phương",Gia Lai
+https://vmttv.dpdns.org/tv360/?id=gia-lai
+#EXTINF:-1 tvg-name="Khánh Hòa" tvg-id="mytv:114" tvg-logo="https://nexttivi.github.io/logo/khanhhoa.png" group-title="Kênh Địa phương",Khánh Hòa
+https://live.fptplay53.net/epzsd1/khanhhoa_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Khánh Hòa 1" tvg-id="tV360:76" tvg-logo="https://nexttivi.github.io/logo/khanhhoa1.png" group-title="Kênh Địa phương",Khánh Hòa 1
+https://live.fptplay53.net/epzsd1/khanhhoa01_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Đắk Lắk" tvg-id="mytv:162" tvg-logo="https://nexttivi.github.io/logo/daklak.png" group-title="Kênh Địa phương",Đắk Lắk
+https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
+#EXTINF:-1 tvg-name="Lâm Đồng 1" tvg-id="mytv:164" tvg-logo="https://nexttivi.github.io/logo/ltv1.png" group-title="Kênh Địa phương",Lâm Đồng 1
+https://live.fptplay53.net/epzsd1/lamdong_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Lâm Đồng 2" tvg-id="mytv:125" tvg-logo="https://nexttivi.github.io/logo/ltv2.png" group-title="Kênh Địa phương",Lâm Đồng 2
+https://freem3u.xyz/api/live/play.m3u8?vid=45
+#EXTINF:-1 tvg-name="Đồng Nai 1" tvg-id="mytv:404" tvg-logo="https://nexttivi.github.io/logo/dongnai1.png" group-title="Kênh Địa phương",Đồng Nai 1
+https://freem3u.xyz/api/live/play.m3u8?vid=53
+#EXTINF:-1 tvg-name="Đồng Nai 2" tvg-id="mytv:95" tvg-logo="https://nexttivi.github.io/logo/dongnai2.png" group-title="Kênh Địa phương",Đồng Nai 2
+https://freem3u.xyz/api/live/play.m3u8?vid=255
+#EXTINF:-1 tvg-name="Đồng Nai 3" tvg-id="mytv:" tvg-logo="https://nexttivi.github.io/logo/dongnai3.png" group-title="Kênh Địa phương",Đồng Nai 3
+https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3
+#EXTINF:-1 tvg-name="Tây Ninh" tvg-id="mytv:47" tvg-logo="https://nexttivi.github.io/logo/tayninh.png" group-title="Kênh Địa phương",Tây Ninh
+https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
+#EXTINF:-1 tvg-name="Đồng Tháp 1" tvg-id="mytv:96" tvg-logo="https://nexttivi.github.io/logo/dongthap1.png" group-title="Kênh Địa phương",Đồng Tháp 1
+https://618b88f69e53b.streamlock.net:443/THDT/thdttv/playlist.m3u8
+#EXTINF:-1 tvg-name="Đồng Tháp 2 Miền Tây" tvg-id="mytv:54" tvg-logo="https://nexttivi.github.io/logo/dongthap2.png" group-title="Kênh Địa phương",Đồng Tháp 2 Miền Tây
+https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8
+#EXTINF:-1 tvg-name="An Giang 1" tvg-id="mytv:433" tvg-logo="https://nexttivi.github.io/logo/angiang1.png" group-title="Kênh Địa phương",An Giang 1
+https://live.fptplay53.net/epzsd1/angiang01_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="An Giang 2" tvg-id="mytv:34" tvg-logo="https://nexttivi.github.io/logo/angiang2.png" group-title="Kênh Địa phương",An Giang 2
+https://live.fptplay53.net/epzhd2/angiang02hd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="An Giang 3" tvg-id="mytv:" tvg-logo="https://nexttivi.github.io/logo/angiang3.png" group-title="Kênh Địa phương",An Giang 3
+https://live.fptplay53.net/epzsd1/angiang03_hls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-name="Cần Thơ 1" tvg-id="mytv:39" tvg-logo="https://nexttivi.github.io/logo/cantho1.png" group-title="Kênh Địa phương",Cần Thơ 1
+https://live.canthotv.vn/live/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Cần Thơ 2" tvg-id="mytv:181" tvg-logo="https://nexttivi.github.io/logo/cantho2.png" group-title="Kênh Địa phương",Cần Thơ 2
+https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Cần Thơ 3" tvg-id="mytv:52" tvg-logo="https://nexttivi.github.io/logo/cantho3.png" group-title="Kênh Địa phương",Cần Thơ 3
+https://live.canthotv.vn/cs3/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Cà Mau" tvg-id="mytv:123" tvg-logo="https://nexttivi.github.io/logo/camau.png" group-title="Kênh Địa phương",Cà Mau
+https://live.fptplay53.net/epzhd2/camauhd_vhls.smil/chunklist.m3u8
