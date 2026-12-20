@@ -1,93 +1,42 @@
-#EXTM3U url-tvg="https://epg.io.vn/epg.xml" catchup="default"
-
 #EXTM3U url-tvg="https://lichphatsong.io.vn/epg.xml"
 
-#----------------------- VTV GROUP -------------------------------#
-#GROUP-LOGO:https://i.imgur.com/NB53sZL.png
+#----------------------- VTV -------------------------------#
 
-#----------------------- VTV1 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV1.vn@HD" tvg-name="VTV1 HD" tvg-logo="https://i.ibb.co/Mx2f0pz4/1.png" group-title="01. VTV",VTV1 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv1/index.m3u8
-#SERVER-PRIORITY:2
-https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
-#SERVER-PRIORITY:3
-https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd
+#EXTINF:-1 tvg-id="vtv1hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/Mx2f0pz4/1.png",VTV1 HD
+https://freem3u.xyz/api/live/play.m3u8?vid=2
 
-#----------------------- VTV2 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV2.vn@HD" tvg-name="VTV2 HD" tvg-logo="https://i.ibb.co/PGNgKx9V/2.png" group-title="01. VTV",VTV2 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv2/index.m3u8
-#SERVER-PRIORITY:2
-http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
+#EXTINF:-1 tvg-id="vtv2hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/PGNgKx9V/2.png",VTV2 HD
+https://vmttv.dpdns.org/tv360/?id=vtv2
 
-#----------------------- VTV3 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV3.vn@HD" tvg-name="VTV3 HD" tvg-logo="https://i.ibb.co/Y7NfwgYG/3.png" group-title="01. VTV",VTV3 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv3/index.m3u8
-#SERVER-PRIORITY:2
-http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
+#EXTINF:-1 tvg-id="vtv3hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/Y7NfwgYG/3.png",VTV3 HD
+https://vmttv.dpdns.org/tv360/?id=vtv3
 
-#----------------------- VTV4 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV4.vn@HD" tvg-name="VTV4 HD" tvg-logo="https://i.ibb.co/LzwVFsZX/4.png" group-title="01. VTV",VTV4 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv4/index.m3u8
-#SERVER-PRIORITY:2
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+#EXTINF:-1 tvg-id="vtv4hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/LzwVFsZX/4.png",VTV4 HD
+https://vmttv.dpdns.org/tv360/?id=vtv4
 
-#----------------------- VTV5 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV5.vn@HD" tvg-name="VTV5 HD" tvg-logo="https://i.ibb.co/DHYhZ3hp/5.png" group-title="01. VTV",VTV5 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv5/index.m3u8
-#SERVER-PRIORITY:2
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/master.m3u8
+#EXTINF:-1 tvg-id="vtv5hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/DHYhZ3hp/5.png",VTV5 HD
+https://freem3u.xyz/api/live/play.m3u8?vid=110
 
-#----------------------- VTV5 TAY NAM BO HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV5TayNamBo.vn@HD" tvg-name="VTV5 Tây Nam Bộ HD" tvg-logo="https://i.ibb.co/jKfTpYv/5tnb.png" group-title="01. VTV",VTV5 Tây Nam Bộ HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv5tnb/index.m3u8
-#SERVER-PRIORITY:2
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtnb" group-title="01. VTV" tvg-logo="https://i.ibb.co/jKfTpYv/5tnb.png",VTV5 Tây Nam Bộ HD
+https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nam-bo
 
-#----------------------- VTV5 TAY NGUYEN HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV5TayNguyen.vn@HD" tvg-name="VTV5 Tây Nguyên HD" tvg-logo="https://i.ibb.co/W4JJFvp0/5tn.png" group-title="01. VTV",VTV5 Tây Nguyên HD
-#SERVER-PRIORITY:1
-http://dethich.pw/vtv5tn/index.m3u8
-#SERVER-PRIORITY:2
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8
+#EXTINF:-1 tvg-id="vtv5hdtn" group-title="01. VTV" tvg-logo="https://i.ibb.co/W4JJFvp0/5tn.png",VTV5 Tây Nguyên HD
+https://vmttv.dpdns.org/tv360/?id=vtv5-tay-nguyen
 
-#----------------------- VTV6 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV6.vn@HD" tvg-name="VTV6 HD" tvg-logo="https://i.ibb.co/Jw7jLfBH/6.png" group-title="01. VTV",VTV6 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv6/index.m3u8
-#SERVER-PRIORITY:2
-https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv6__vtv720p-h264/index.m3u8
+#EXTINF:-1 tvg-id="vtv6hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/Jw7jLfBH/6.png",VTV6 HD
+https://vmttv.dpdns.org/tv360/?id=vtv6
 
-#----------------------- VTV7 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV7.vn@HD" tvg-name="VTV7 HD" tvg-logo="https://i.ibb.co/ZRbyjhXg/7.png" group-title="01. VTV",VTV7 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv7/index.m3u8
-#SERVER-PRIORITY:2
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
+#EXTINF:-1 tvg-id="vtv7hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/ZRbyjhXg/7.png",VTV7 HD
+https://vmttv.dpdns.org/tv360/?id=vtv7
 
-#----------------------- VTV8 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV8.vn@HD" tvg-name="VTV8 HD" tvg-logo="https://i.ibb.co/CKBzy9T1/8.png" group-title="01. VTV",VTV8 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv8/index.m3u8
-#SERVER-PRIORITY:2
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
+#EXTINF:-1 tvg-id="vtv8hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/CKBzy9T1/8.png" catchup="default" catchup-days="2",VTV8 HD
+https://vmttv.dpdns.org/tv360/?id=vtv8
 
-#----------------------- VTV9 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV9.vn@HD" tvg-name="VTV9 HD" tvg-logo="https://i.ibb.co/fwXvSSn/9.png" group-title="01. VTV",VTV9 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv9/index.m3u8
-#SERVER-PRIORITY:2
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+#EXTINF:-1 tvg-id="vtv9hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/fwXvSSn/9.png",VTV9 HD
+https://vmttv.dpdns.org/tv360/?id=vtv9
 
-#----------------------- VTV10 HD -------------------------------#
-#EXTINF:-1 tvg-id="VTV10.vn@HD" tvg-name="VTV10 HD" tvg-logo="https://i.ibb.co/WN9m3qvT/10.png" group-title="01. VTV",VTV10 HD
-#SERVER-PRIORITY:1
-https://dethich.pw/vtv10/index.m3u8
+#EXTINF:-1 tvg-id="vtv10hd" group-title="01. VTV" tvg-logo="https://i.ibb.co/WN9m3qvT/10.png",VTV10 HD
+https://vmttv.dpdns.org/tv360/?id=vtv10
 
 
 # Disclaimer: Links were collected on the internet. For legal issues, please contact appropriate media file owners/hosters.
