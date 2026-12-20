@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://lichphatsong.io.vn/epg.xml" catchup="default"
+#EXTM3U url-tvg="https://epg.io.vn/epg.xml" catchup="default"
 
 #-----------------------vtv-------------------------------#
 #EXTINF:-1 group-title="vtv" tvg-logo="https://i.imgur.com/nfkmvAY.png",VTV1
